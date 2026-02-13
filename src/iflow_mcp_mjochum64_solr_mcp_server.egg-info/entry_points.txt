@@ -1,0 +1,2 @@
+[console_scripts]
+solr-mcp-server = src.server.mcp_server:app

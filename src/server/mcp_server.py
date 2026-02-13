@@ -20,19 +20,11 @@ import httpx
 from dotenv import load_dotenv
 from mcp.server.fastmcp import FastMCP, Context
 
-# Projektpfad zum System-Pfad hinzufügen, um absolute Imports zu ermöglichen
-# Dadurch können wir den Server mit 'mcp dev' und 'python run_server.py' ausführen
-project_dir = str(
-    Path(__file__).parents[2]
-)  # Zwei Ebenen nach oben: src/server -> src -> Projektwurzel
-if project_dir not in sys.path:
-    sys.path.insert(0, project_dir)
-    print(f"Added {project_dir} to system path")
 
 # Importiere lokale Module
-from src.server.models import SearchParams, GetDocumentParams
-from src.server.solr_client import SolrClient
-from src.server.oauth import (
+from server.models import SearchParams, GetDocumentParams
+from server.solr_client import SolrClient
+from server.oauth import (
     OAuth2Config,
     TokenValidator,
     OAuthError,

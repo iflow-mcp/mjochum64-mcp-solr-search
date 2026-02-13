@@ -1,0 +1,191 @@
+Building source distribution...
+/root/.cache/uv/builds-v0/.tmpYUFrhp/lib/python3.10/site-packages/setuptools/config/_apply_pyprojecttoml.py:82: SetuptoolsDeprecationWarning: `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+  corresp(dist, value, root_dir)
+/root/.cache/uv/builds-v0/.tmpYUFrhp/lib/python3.10/site-packages/setuptools/config/expand.py:126: SetuptoolsWarning: File '/app/auto-mcp-upload/data/9152/LICENSE' cannot be found
+  return '\n'.join(
+running egg_info
+creating src/iflow_mcp_mjochum64_solr_mcp_server.egg-info
+writing src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/PKG-INFO
+writing dependency_links to src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/dependency_links.txt
+writing entry points to src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/entry_points.txt
+writing requirements to src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/requires.txt
+writing top-level names to src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/top_level.txt
+writing manifest file 'src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/SOURCES.txt'
+reading manifest file 'src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/SOURCES.txt'
+writing manifest file 'src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/SOURCES.txt'
+/root/.cache/uv/builds-v0/.tmpYUFrhp/lib/python3.10/site-packages/setuptools/config/_apply_pyprojecttoml.py:82: SetuptoolsDeprecationWarning: `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+  corresp(dist, value, root_dir)
+/root/.cache/uv/builds-v0/.tmpYUFrhp/lib/python3.10/site-packages/setuptools/config/expand.py:126: SetuptoolsWarning: File '/app/auto-mcp-upload/data/9152/LICENSE' cannot be found
+  return '\n'.join(
+running sdist
+running egg_info
+writing src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/PKG-INFO
+writing dependency_links to src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/dependency_links.txt
+writing entry points to src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/entry_points.txt
+writing requirements to src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/requires.txt
+writing top-level names to src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/top_level.txt
+reading manifest file 'src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/SOURCES.txt'
+writing manifest file 'src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/SOURCES.txt'
+running check
+creating iflow_mcp_mjochum64_solr_mcp_server-1.5.0
+creating iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src
+creating iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src/iflow_mcp_mjochum64_solr_mcp_server.egg-info
+creating iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src/server
+creating iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src/utils
+creating iflow_mcp_mjochum64_solr_mcp_server-1.5.0/tests
+copying files to iflow_mcp_mjochum64_solr_mcp_server-1.5.0...
+copying README.md -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0
+copying pyproject.toml -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0
+copying src/fastapi_server.py -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src
+copying src/main.py -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src
+copying src/server.py -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src
+copying src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/PKG-INFO -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src/iflow_mcp_mjochum64_solr_mcp_server.egg-info
+copying src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/SOURCES.txt -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src/iflow_mcp_mjochum64_solr_mcp_server.egg-info
+copying src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/dependency_links.txt -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src/iflow_mcp_mjochum64_solr_mcp_server.egg-info
+copying src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/entry_points.txt -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src/iflow_mcp_mjochum64_solr_mcp_server.egg-info
+copying src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/requires.txt -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src/iflow_mcp_mjochum64_solr_mcp_server.egg-info
+copying src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/top_level.txt -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src/iflow_mcp_mjochum64_solr_mcp_server.egg-info
+copying src/server/__init__.py -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src/server
+copying src/server/http_server.py -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src/server
+copying src/server/mcp_server.py -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src/server
+copying src/server/models.py -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src/server
+copying src/server/oauth.py -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src/server
+copying src/server/solr_client.py -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src/server
+copying src/utils/__init__.py -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src/utils
+copying tests/test_integration_server.py -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/tests
+copying tests/test_main.py -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/tests
+copying tests/test_oauth.py -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/tests
+copying tests/test_oauth_integration.py -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/tests
+copying tests/test_server.py -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/tests
+copying src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/SOURCES.txt -> iflow_mcp_mjochum64_solr_mcp_server-1.5.0/src/iflow_mcp_mjochum64_solr_mcp_server.egg-info
+Writing iflow_mcp_mjochum64_solr_mcp_server-1.5.0/setup.cfg
+Creating tar archive
+removing 'iflow_mcp_mjochum64_solr_mcp_server-1.5.0' (and everything under it)
+Building wheel from source distribution...
+/root/.cache/uv/builds-v0/.tmpxwzQnf/lib/python3.10/site-packages/setuptools/config/_apply_pyprojecttoml.py:82: SetuptoolsDeprecationWarning: `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+  corresp(dist, value, root_dir)
+/root/.cache/uv/builds-v0/.tmpxwzQnf/lib/python3.10/site-packages/setuptools/config/expand.py:126: SetuptoolsWarning: File '/root/.cache/uv/sdists-v9/.tmpA3Y8xF/iflow_mcp_mjochum64_solr_mcp_server-1.5.0/LICENSE' cannot be found
+  return '\n'.join(
+running egg_info
+writing src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/PKG-INFO
+writing dependency_links to src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/dependency_links.txt
+writing entry points to src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/entry_points.txt
+writing requirements to src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/requires.txt
+writing top-level names to src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/top_level.txt
+reading manifest file 'src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/SOURCES.txt'
+writing manifest file 'src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/SOURCES.txt'
+/root/.cache/uv/builds-v0/.tmpxwzQnf/lib/python3.10/site-packages/setuptools/config/_apply_pyprojecttoml.py:82: SetuptoolsDeprecationWarning: `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+  corresp(dist, value, root_dir)
+/root/.cache/uv/builds-v0/.tmpxwzQnf/lib/python3.10/site-packages/setuptools/config/expand.py:126: SetuptoolsWarning: File '/root/.cache/uv/sdists-v9/.tmpA3Y8xF/iflow_mcp_mjochum64_solr_mcp_server-1.5.0/LICENSE' cannot be found
+  return '\n'.join(
+running bdist_wheel
+running build
+running build_py
+creating build/lib
+copying src/fastapi_server.py -> build/lib
+copying src/main.py -> build/lib
+copying src/server.py -> build/lib
+creating build/lib/utils
+copying src/utils/__init__.py -> build/lib/utils
+creating build/lib/server
+copying src/server/solr_client.py -> build/lib/server
+copying src/server/mcp_server.py -> build/lib/server
+copying src/server/http_server.py -> build/lib/server
+copying src/server/__init__.py -> build/lib/server
+copying src/server/models.py -> build/lib/server
+copying src/server/oauth.py -> build/lib/server
+running egg_info
+writing src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/PKG-INFO
+writing dependency_links to src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/dependency_links.txt
+writing entry points to src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/entry_points.txt
+writing requirements to src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/requires.txt
+writing top-level names to src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/top_level.txt
+reading manifest file 'src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/SOURCES.txt'
+writing manifest file 'src/iflow_mcp_mjochum64_solr_mcp_server.egg-info/SOURCES.txt'
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/utils
+copying build/lib/utils/__init__.py -> build/bdist.linux-x86_64/wheel/./utils
+creating build/bdist.linux-x86_64/wheel/server
+copying build/lib/server/solr_client.py -> build/bdist.linux-x86_64/wheel/./server
+copying build/lib/server/mcp_server.py -> build/bdist.linux-x86_64/wheel/./server
+copying build/lib/server/http_server.py -> build/bdist.linux-x86_64/wheel/./server
+copying build/lib/server/__init__.py -> build/bdist.linux-x86_64/wheel/./server
+copying build/lib/server/models.py -> build/bdist.linux-x86_64/wheel/./server
+copying build/lib/server/oauth.py -> build/bdist.linux-x86_64/wheel/./server
+copying build/lib/fastapi_server.py -> build/bdist.linux-x86_64/wheel/.
+copying build/lib/main.py -> build/bdist.linux-x86_64/wheel/.
+copying build/lib/server.py -> build/bdist.linux-x86_64/wheel/.
+running install_egg_info
+Copying src/iflow_mcp_mjochum64_solr_mcp_server.egg-info to build/bdist.linux-x86_64/wheel/./iflow_mcp_mjochum64_solr_mcp_server-1.5.0-py3.10.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/iflow_mcp_mjochum64_solr_mcp_server-1.5.0.dist-info/WHEEL
+creating '/app/auto-mcp-upload/data/9152/dist/.tmp-gsruo006/iflow_mcp_mjochum64_solr_mcp_server-1.5.0-py3-none-any.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'fastapi_server.py'
+adding 'main.py'
+adding 'server.py'
+adding 'server/__init__.py'
+adding 'server/http_server.py'
+adding 'server/mcp_server.py'
+adding 'server/models.py'
+adding 'server/oauth.py'
+adding 'server/solr_client.py'
+adding 'utils/__init__.py'
+adding 'iflow_mcp_mjochum64_solr_mcp_server-1.5.0.dist-info/METADATA'
+adding 'iflow_mcp_mjochum64_solr_mcp_server-1.5.0.dist-info/WHEEL'
+adding 'iflow_mcp_mjochum64_solr_mcp_server-1.5.0.dist-info/entry_points.txt'
+adding 'iflow_mcp_mjochum64_solr_mcp_server-1.5.0.dist-info/top_level.txt'
+adding 'iflow_mcp_mjochum64_solr_mcp_server-1.5.0.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+Successfully built dist/iflow_mcp_mjochum64_solr_mcp_server-1.5.0.tar.gz
+Successfully built dist/iflow_mcp_mjochum64_solr_mcp_server-1.5.0-py3-none-any.whl

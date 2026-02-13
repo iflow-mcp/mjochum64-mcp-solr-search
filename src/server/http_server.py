@@ -27,8 +27,8 @@ if project_dir not in sys.path:
     print(f"Added {project_dir} to system path")
 
 # Importiere lokale Module
-from src.server.models import SearchParams, GetDocumentParams, ErrorResponse
-from src.server.solr_client import SolrClient
+from server.models import SearchParams, GetDocumentParams, ErrorResponse
+from server.solr_client import SolrClient
 
 # Logger für diese Datei konfigurieren
 logging.basicConfig(
